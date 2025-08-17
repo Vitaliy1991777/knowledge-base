@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Контейнер для всех колонок. Используем flexbox для их расположения в ряд */
+.knowledge-base {
+    display: flex;
+    gap: 20px; /* Расстояние между колонками */
+}
+
+/* Стили для каждой колонки */
+.column {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 5px;
+    width: 33%; /* Каждая колонка занимает треть ширины */
+}
+
+.column ul {
+    list-style-type: none; /* Убираем маркеры у списка */
+    padding: 0;
+    margin: 0;
+}
+
+.column li {
+    padding: 10px;
+    cursor: pointer; /* Делаем курсор-руку, намекая на кликабельность */
+    border-radius: 3px;
+    margin-top: 5px;
+}
+
+/* Стиль при наведении мыши для красоты */
+.column li:hover {
+    background-color: #f0f0f0;
+}
+
+/* А вот и наша подсветка из ТЗ! */
+.column li.active {
+    background-color: yellow;
+    font-weight: bold;
+}
