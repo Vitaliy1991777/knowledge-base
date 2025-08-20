@@ -1,0 +1,39 @@
+{
+  "contacts": [
+    {
+      "id": 15,
+      "first_name": "Иван",
+      "last_name": "Петров"
+    },
+    {
+      "id": 25,
+      "first_name": "Наталья",
+      "last_name": "Сидорова"
+    },
+    {
+      "id": 30,
+      "first_name": "Василий",
+      "last_name": "Иванов"
+    }
+  ],
+  "deals": [
+    {
+      "id": 1,
+      "name": "Хотят люстру",
+      "amount": 4000,
+      "contact_ids": [15, 25]
+    },
+    {
+      "id": 14,
+      "name": "Хотят светильник",
+      "amount": 1500,
+      "contact_ids": [25]
+    },
+    {
+      "id": 2,
+      "name": "Пока думают",
+      "amount": 10000,
+      "contact_ids": [15]
+    }
+  ]
+}
